@@ -1,0 +1,6 @@
+{
+  "name": "ApnaBazaar",
+  "description": "Pakistan's curated e-commerce and social reselling marketplace featuring fashion, beauty, jewellery, electronics, home & kitchen, and footwear in PKR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
